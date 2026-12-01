@@ -1,8 +1,14 @@
-dnstable-convert (0.14.1) debian-fsi; urgency=medium
+dnstable-convert (0.15.0) debian-fsi; urgency=medium
 
-  * TODO
+  * Add new -k flag to skip malformed input messages instead of aborting.
 
- -- DomainTools LLC <software@domaintools.com>  Thu, 11 Sep 2026 12:00:00 -0500
+  * Stats output includes a count of skipped messages.
+
+  * Improve command-line option parsing (use parse_long() for -l, -m, -t).
+
+  * Add unit tests for mtbl 1.7.0 threading (-t) and blocksize (-b) options.
+
+ -- DomainTools LLC <software@domaintools.com>  Tue, 01 Dec 2026 14:41:45 -0600
 
 dnstable-convert (0.14.0-1) debian-fsi; urgency=medium
 
