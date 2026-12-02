@@ -1,3 +1,15 @@
+dnstable-convert (0.15.0) debian-fsi; urgency=medium
+
+  * Add new -k flag to skip malformed input messages instead of aborting.
+
+  * Stats output includes a count of skipped messages.
+
+  * Improve command-line option parsing (use parse_long() for -l, -m, -t).
+
+  * Add unit tests for mtbl 1.7.0 threading (-t) and blocksize (-b) options.
+
+ -- DomainTools LLC <software@domaintools.com>  Tue, 01 Dec 2026 14:41:45 -0600
+
 dnstable-convert (0.14.0-1) debian-fsi; urgency=medium
 
   * dnstable_convert: Add -t <COUNT> option to specify the maximum number of
